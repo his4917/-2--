@@ -1,0 +1,10 @@
+com\secondhand\model\Product.class
+com\secondhand\service\UserService.class
+com\secondhand\service\ProductService.class
+com\secondhand\TestData.class
+com\secondhand\model\User.class
+com\secondhand\repository\UserRepository.class
+com\secondhand\repository\ProductRepository.class
+com\secondhand\Application.class
+com\secondhand\controller\UserController.class
+com\secondhand\controller\ProductController.class
